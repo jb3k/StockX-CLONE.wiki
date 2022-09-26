@@ -12,7 +12,7 @@ StockY, a StockX clone, is a website for users to buy and sell shoes and apparel
 
 ## 2. Shopping cart
 * Logged in users can add to shopping cart.
-* Logged in users can edit and delete their own shopping cart.
+* Logged in users can edit and delete their own order / shopping cart.
 * All users can view all available items
 
 ## 3. Listings
