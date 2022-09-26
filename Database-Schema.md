@@ -16,6 +16,7 @@
 | shoe_size   | integer   |                 |
 | apparel_size   | string |                 |
 
+
 ## `apparel`
 
 | column name | data type | details               |
@@ -30,7 +31,7 @@
 | style       | string    | not null              |
 | condition   | string    | not null              |
 
-* `userId` references `users` table
+
 
 ## `listings`
 
@@ -38,14 +39,15 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | price         | integer   | not null              |
-| userId        | integer   | not null, foreign key |
+| user_id        | integer  | not null, foreign key |
 | apparel_id    | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 | shoe_size     | integer   |                       |
 | apparel_size   | string   |                       |
 
-
+* `user_id` references `users` table
+* `apparel_d` references `apparel` table
 
 ## `cart`
 
@@ -61,6 +63,12 @@
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
+
+* `user_id` references `users` table
+* `apparel_d` references `apparel` table
+
+
+
 ## `followers`
 
 | column name   | data type | details               |
@@ -71,5 +79,5 @@
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
-
-
+* `user_id` references `users` table
+* `apparel_d` references `apparel` table
