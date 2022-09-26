@@ -1,3 +1,7 @@
+## Database Schema Design for StockY
+
+![StockY-db-schema]()
+
 
 ## `users`
 
