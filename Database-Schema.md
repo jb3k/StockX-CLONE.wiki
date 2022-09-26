@@ -16,7 +16,7 @@
 | shoe_size   | integer   |                 |
 | apparel_size   | string |                 |
 
-## 'apparel`
+## `apparel`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -47,7 +47,7 @@
 
 
 
-## 'cart`
+## `cart`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
