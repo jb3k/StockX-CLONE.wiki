@@ -101,8 +101,8 @@
 2. left container
 3. header - main container
 4. body - main container 
-> image of shoe
-> details of the shoe
+    *image of shoe
+    * details of the shoe
 
 
 
