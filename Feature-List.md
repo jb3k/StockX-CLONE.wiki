@@ -24,6 +24,6 @@ StockY, a StockX clone, is a website for users to buy and sell shoes and apparel
 ## 4. Bonus features
 
 * Search bar 
+* Logged in users can follow sneakers they are looking to buy / sell. 
 * Logged in users (buyers )can use bidding instead of buy
 * Logged in users (sellers) can use bidding function to sell at lower/higher than asking price  
-* Logged in users can follow sneakers they are looking to buy / sell. 
