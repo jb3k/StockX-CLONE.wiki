@@ -1,6 +1,6 @@
 ## Database Schema Design for StockY
 
-![StockY-db-schema](https://github.com/jb3k/StockX-CLONE/blob/main/schema/StockY%20Schema.png)
+![StockY-db-schema](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/StockY%20Schema.png)
 
 
 ## `users`
