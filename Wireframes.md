@@ -84,7 +84,7 @@
 5. user information
 
 ## Buy/sell page (page 3)
-![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/purchase-order/cart.png)
+![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/purchase-order.png)
 1. left container(shoe)
 2. right containter
 3. review order header
