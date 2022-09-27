@@ -18,6 +18,12 @@
 3. search bar (maybe)
 
 
+## Navbar
+![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/navbar-profile-bttn.png)
+
+* will only have 4 of the features: Buying, Selling, Profile, Logout. (maybe following)
+
+
 
 ## Mainpage (top)
 ![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/mainpage.png)
@@ -76,5 +82,34 @@
 3. top button
 4. payment info
 5. user information
+
+
+## User Page
+![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/User-page.png)
+
+1. main container
+2. left container
+3. top - main container
+4. body - main container 
+
+
+
+## Buy / Sell history Page
+![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/Buying-selling-history.png)
+
+1. main container
+2. left container
+3. header - main container
+4. body - main container 
+> image of shoe
+> details of the shoe
+
+
+
+## sell page
+![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/sell.png)
+
+1. text
+2. search bar
 
 
