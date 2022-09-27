@@ -14,7 +14,6 @@
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 | shoe_size   | integer   |                 |
-| apparel_size   | string |                 |
 
 
 ## `apparel`
@@ -22,21 +21,20 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
 | name        | string    | not null              |
-| image_ur    | string    | not null              |
 | description | string    | not null,  |
 | colorway    | string    | not null,  |
 | release_date| datetime  | not null              |
 | brand       | string    | not null              |
 | retail_price| integer   | not null              |
 | style       | string    | not null              |
+| type        | string    | not null              |
 | condition   | string    | not null              |
 | price_sold  | integer   | not null              |
 | size        | integer   | not null              |
 | quantity_sold  | datetime  | not null                  |
 | created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 
 
@@ -49,7 +47,7 @@
 | user_id       | integer   | not null, foreign key |
 | apparel_id    | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 | size          | integer   |                       |
 | quantity      | integer   |                       |
 
@@ -62,13 +60,14 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
-| listings_id  | integer   | not null, foreign key |
-| address     | string.   | not null              |
+| listings_id | integer   | not null, foreign key |
+| address     | string    | not null              |
 | city        | string    | not null              |
 | state       | integer   | not null              |
 | country     | string    | not null              |
+| zipcode     | integer   | not null              |
 | created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
 * `user_id` references `users` table
