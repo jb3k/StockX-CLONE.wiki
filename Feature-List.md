@@ -10,9 +10,9 @@ StockY, a StockX clone, is a website for users to buy and sell shoes and apparel
 * Logged in users are will have their account name displayed at the top right.
 * Logged out users will have access to the main page, but have login/signup buttons at the top right
 
-## 2. Shopping cart
-* Logged in users can add to shopping cart.
-* Logged in users can edit and delete their own order / shopping cart.
+## 2. Purchase History
+* Logged in users can add to purchase history.
+* Logged in users can edit and delete their own purchase history.
 * All users can view all available items
 
 ## 3. Listings
@@ -23,6 +23,7 @@ StockY, a StockX clone, is a website for users to buy and sell shoes and apparel
 
 ## 4. Bonus features
 
+* React-d3-package
 * Search bar 
 * Logged in users can follow sneakers they are looking to buy / sell. 
 * Logged in users (buyers )can use bidding instead of buy
