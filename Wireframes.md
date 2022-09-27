@@ -41,18 +41,18 @@
 1. title container
 2. title
 3. brands
-4. social media info
-5. extra footer details 
+4. social media info (linkedIn, github)
+5. extra footer details (actual links to their site for aboute, teams, help, etc..)
 
 
 ## Sneaker page (top)
 ![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/top-apparel-page.png)
 
 1. container for top portion
-2. left container
-3. right container
-4. related products
-5. product details
+2. Related products container
+3. product details
+4. product image container
+5. product buying form container
 
 
 ## Sneaker page (bottom)
@@ -64,7 +64,7 @@
 
 
 
-## Buy/sell page
+## Buy/sell page (page 1)
 ![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/Buy-Sell-page.png)
 
 1. left container (shoe)
@@ -74,7 +74,7 @@
 
 
 
-## Buy/sell page
+## Buy/sell page (page 2)
 ![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/cart.png)
 
 1. left container (shoe)
@@ -82,6 +82,15 @@
 3. top button
 4. payment info
 5. user information
+
+## Buy/sell page (page 3)
+![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/purchase-order/cart.png)
+1. left container(shoe)
+2. right containter
+3. review order header
+4. price details container
+5. submit form container
+
 
 
 ## User Page
@@ -106,7 +115,7 @@
 
 
 
-## sell page
+## sell page (future feature)
 ![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/sell.png)
 
 1. text
