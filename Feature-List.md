@@ -10,9 +10,9 @@ StockY, a StockX clone, is a website for users to buy and sell shoes and apparel
 * Logged in users are will have their account name displayed at the top right.
 * Logged out users will have access to the main page, but have login/signup buttons at the top right
 
-## 2. Purchase History
+## 2. Purchase / Purchase History
 * Logged in users can add to purchase history.
-* Logged in users can edit and delete their own purchase history.
+* Logged in users can edit and delete their own purchases.
 * All users can view all available items
 
 ## 3. Listings
