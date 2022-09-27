@@ -24,6 +24,7 @@ StockY, a StockX clone, is a website for users to buy and sell shoes and apparel
 ## 4. Bonus features
 
 * React-d3-package
+* AWS package
 * Search bar 
 * Logged in users can follow sneakers they are looking to buy / sell. 
 * Logged in users (buyers )can use bidding instead of buy
