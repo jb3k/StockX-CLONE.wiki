@@ -22,14 +22,21 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
 | name        | string    | not null              |
+| image_ur    | string    | not null              |
 | description | string    | not null,  |
 | colorway    | string    | not null,  |
 | release_date| datetime  | not null              |
 | brand       | string    | not null              |
-| retail_price | integer  | not null              |
+| retail_price| integer   | not null              |
 | style       | string    | not null              |
 | condition   | string    | not null              |
+| price_sold  | integer   | not null              |
+| size        | integer   | not null              |
+| quantity_sold  | datetime  | not null                  |
+| created_at  | datetime  | not null                  |
+| updated-at  | datetime  | not null                  |
 
 
 
@@ -39,23 +46,23 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | price         | integer   | not null              |
-| user_id        | integer  | not null, foreign key |
+| user_id       | integer   | not null, foreign key |
 | apparel_id    | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
-| shoe_size     | integer   |                       |
-| apparel_size   | string   |                       |
+| size          | integer   |                       |
+| quantity      | integer   |                       |
 
 * `user_id` references `users` table
-* `apparel_d` references `apparel` table
+* `apparel_id` references `apparel` table
 
-## `cart`
+## `purchases`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| userId      | integer   | not null, foreign key |
-| apparel_id  | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+| listings_id  | integer   | not null, foreign key |
 | address     | string.   | not null              |
 | city        | string    | not null              |
 | state       | integer   | not null              |
@@ -65,19 +72,17 @@
 
 
 * `user_id` references `users` table
-* `apparel_d` references `apparel` table
+* `listing_id` references `listings` table
 
 
 
-## `followers`
+## `images`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| userId        | integer   | not null, foreign key |
+| image_url     | string    | not null,             |
 | apparel_id    | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
 
-* `user_id` references `users` table
-* `apparel_d` references `apparel` table
+
+* `apparel_id` references `apparel` table
