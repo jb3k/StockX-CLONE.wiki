@@ -74,31 +74,34 @@
 
 
 
-## Shopping Cart
+## Purchases / Purchase History
 
-### Add to Cart
+### Add to purchases
 
-* As a logged in user, I am able to add shoes / apparel that I want to buy to cart.
+* As a logged in user, I am able to add shoes / apparel that I want to buy.
   *While on this item's page:
     * I am able choose the prices and available sizes of this shoe along with the details of the shoe that I want to sell / buy
+    * Once i have purchased / sold a shoe it is added to the purchase history page
 
 
-### View Cart
 
-* As a logged in buying user, I am able to post shoes / apparel that I want to buy.
-  *While on this page, I can see all the item's I have in my cart.
+### View purchase history
 
-### Update Cart
+* As a logged in buying user, I am able to view my purchase history.
+  *While on this page, I can see all the item's I have every purchased.
+
+
+
+### Update Purchase
 
 * As a logged in user buying shoes, I am edit the shipping address of where I am sending the shoes.
   *While on this item's page:
-    * If I am the owner of the listing, I can update the details of my listings.
-      * For example, editing the amount of shoes I want to sell, or editing the details of the shoe I want to sell
+    * I can edit the address, card information and size that I want to purchase.
 
 
-### Delete Cart
+### Delete Purchase
 
-* As a logged in user buying shoes, I am able to remove items from my cart.
+* As a logged in user buying shoes, I am able to cancel items from my purchase history (in the allowed time).
   *While on this item's page:
      * If I am the owner of the cart, I can remove all the items.
 
