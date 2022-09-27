@@ -15,10 +15,10 @@
 
 1. logo
 2. github, linkedin, sell, login, signup or user info when logged in
-3. search bar (maybe)
+3. search bar (future feature)
 
 
-## Navbar
+## Navbar (profile-button)
 ![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/navbar-profile-bttn.png)
 
 * will only have 4 of the features: Buying, Selling, Profile, Logout. (maybe following)
