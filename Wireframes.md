@@ -59,7 +59,7 @@
 ![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/bottom-apparel-page.png)
 
 1. main bottom container
-2. top graph
+2. top graph (D3.js package)
 3. extra statistics
 
 
