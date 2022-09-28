@@ -181,3 +181,38 @@ user's information.
       }
     }
     ```
+
+
+### GET all Apparel 
+
+* Request
+  * Method: GET
+  * URL: /api/apparel
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    {
+       "Apparel": [{
+            "name": "Jordan 3 Black Cement",
+            "description": "No hyperbole, it was the shoe that saved Nike.",
+            "colorway": "Black / Cement",
+            "release_date": "1988",
+            "brand": "Jordan",
+            "style": "mid",
+            "type": "3",
+            "condition": "New",
+            "retail_price": 200,
+            "price_sold": 800,
+            "quantity_sold": 1,
+            "size": 10
+  
+      }]
+    }
+    ```
+
