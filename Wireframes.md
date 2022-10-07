@@ -93,15 +93,6 @@
 
 
 
-## User Page
-![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/User-page.png)
-
-1. main container
-2. left container
-3. top - main container
-4. body - main container 
-
-
 
 ## Buy / Sell history Page
 ![signup-login-form](https://github.com/jb3k/StockX-CLONE/blob/main/proposal-img/Buying-selling-history.png)
