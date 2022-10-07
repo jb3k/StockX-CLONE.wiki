@@ -30,9 +30,7 @@
 | style       | string    | not null              |
 | type        | string    | not null              |
 | condition   | string    | not null              |
-| price_sold  | integer   | not null              |
 | size        | integer   | not null              |
-| quantity_sold  | datetime  | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
@@ -74,14 +72,3 @@
 * `listing_id` references `listings` table
 
 
-
-## `images`
-
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| image_url     | string    | not null,             |
-| apparel_id    | integer   | not null, foreign key |
-
-
-* `apparel_id` references `apparel` table
