@@ -12,7 +12,7 @@ StockY, a StockX clone, is a website for users to buy and sell shoes and apparel
 
 ## 2. Purchase / Purchase History
 * Logged in users can add to purchase history.
-* Logged in users can edit and delete their own purchases.
+* Logged in users can edit and delete their own purchases if the order hasn't been shipped yet (time limit is 24 hours).
 * All users can view all available items
 
 ## 3. Listings
