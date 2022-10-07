@@ -44,7 +44,7 @@
 
 ### Create Listings
 
-* As a logged in user, I am able to post shoes / apparel that I want to sell.
+* As a logged in user, I am able to post shoes that are in the database that I want to sell.
   *While on this item's page:
     * I am able choose the prices and available sizes of this shoe along with the details of the shoe that I want to sell / buy
 
@@ -78,7 +78,7 @@
 
 ### Add to purchases
 
-* As a logged in user, I am able to add shoes / apparel that I want to buy.
+* As a logged in user, I am able to add shoes that are in the database that I want to buy.
   *While on this item's page:
     * I am able choose the prices and available sizes of this shoe along with the details of the shoe that I want to sell / buy
     * Once i have purchased / sold a shoe it is added to the purchase history page
