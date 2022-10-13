@@ -1,1 +1,1 @@
-Welcome to the GOAT-CLONE wiki!
+Welcome to the StockX-CLONE wiki!
